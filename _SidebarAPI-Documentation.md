@@ -1,1 +1,0 @@
-Here's the API Documentation for TopVoter.
