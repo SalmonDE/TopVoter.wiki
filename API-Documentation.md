@@ -17,7 +17,7 @@ $topVoter->setVoters($value);
 $topVoter->updateParticle();
 $topVoter->sendParticle();
 ```
-*Using this piece of code, you can see what text will be shown on the particle. `TopVoter::updateParticle()` will return it to you:*
+*Using this piece of code, you can see what text will be shown on the particle. `$topVoter->updateParticle()` will return it to you:*
 ```
 $text = $topVoter->updateParticle();
 echo $text;
