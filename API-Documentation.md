@@ -2,7 +2,7 @@
 
 As of commit [e547488](https://github.com/SalmonDE/TopVoter/commit/e54748840ca6dd9df7f35f6f9d93ab096effcceb) TopVoter provides an API that allows other plugins to access it's data and edit it.
 
-*All examples assume that $topVoter is instanceof \SalmonDE\TopVoter\TopVoter**
+**All examples assume that $topVoter is instanceof \SalmonDE\TopVoter\TopVoter**
 
 *Getting the list of voters:*
 ```
